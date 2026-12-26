@@ -1,0 +1,34 @@
+#!name=MeituSVIP_Xwuan
+#!desc=Meitu SVIP - Wink, Meitu Xiuxiu, BeautyCam, AirBrush + ad block
+#!author=Xwuan
+
+[General]
+bypass-system = true
+skip-proxy = *.local, *.crashlytics.com
+tun-excluded-routes = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12
+
+[Rule]
+DOMAIN-SUFFIX,corp.meitu.com,REJECT
+DOMAIN-SUFFIX,gg.meitu.com,REJECT
+DOMAIN-SUFFIX,message.meitu.com,REJECT
+DOMAIN-SUFFIX,tuiguang.meitu.com,REJECT
+DOMAIN-SUFFIX,xiuxiu.android.dl.meitu.com,REJECT
+DOMAIN-SUFFIX,adui.tg.meitu.com,REJECT
+DOMAIN-SUFFIX,rabbit.tg.meitu.com,REJECT
+DOMAIN-SUFFIX,meitubeauty.meitudata.com,REJECT
+DOMAIN-SUFFIX,xiuxiu.mobile.meitudata.com,REJECT
+DOMAIN-SUFFIX,dc.meitustat.com,REJECT
+DOMAIN-SUFFIX,mdc.meitustat.com,REJECT
+DOMAIN-SUFFIX,rabbit.meitustat.com,REJECT
+
+[URL Rewrite]
+^https?:\/\/mea\.meitudata\.com\/kaiping - reject
+
+[Script]
+MeituSVIP = type=http-response,pattern=^https?:\/\/(api-sub(?:-backup)?|api-[a-z0-9-]+)\.meitu\.com\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+WinkVesdk = type=http-response,pattern=^https?:\/\/vesdk\.meitu\.com\/(subscribe\/|meitu_ai\/valid),requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+MeituXiuxiu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d+\/(vip|user|center|home|h\d)\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+MeituPosters = type=http-response,pattern=^https?:\/\/api\.posters\.meitu\.com\/center\/user_rights(_consume)?\.json,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+
+[MITM]
+hostname = %APPEND% api-sub.meitu.com, api-sub-backup.meitu.com, api-*.meitu.com, vesdk.meitu.com, *.xiuxiu.meitu.com, api.posters.meitu.com
