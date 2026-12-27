@@ -10,5 +10,5 @@ tun-excluded-routes = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12
 hostname = api.revenuecat.com, buy.itunes.apple.com, api-sub.meitu.com, api-sub-backup.meitu.com, api-*.meitu.com, vesdk.meitu.com
 
 [Script]
-WinkVipCrack.js=type=http-response,pattern=^https?:\/\/(api-sub(?:-backup)?|api-[a-z0-9-]+)\.meitu\.com\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
-WinkVesdk=type=http-response,pattern=^https?:\/\/vesdk\.meitu\.com\/(subscribe\/|meitu_ai\/valid),requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+WinkVipCrack.js=type=http-response,pattern=^https?:\/\/(api-sub(?:-backup)?|api-[a-z0-9-]+)\.meitu\.com\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js
+WinkVesdk=type=http-response,pattern=^https?:\/\/vesdk\.meitu\.com\/(subscribe\/|meitu_ai\/valid),requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js

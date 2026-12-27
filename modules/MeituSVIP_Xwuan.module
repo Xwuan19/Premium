@@ -25,10 +25,10 @@ DOMAIN-SUFFIX,rabbit.meitustat.com,REJECT
 ^https?:\/\/mea\.meitudata\.com\/kaiping - reject
 
 [Script]
-MeituSVIP = type=http-response,pattern=^https?:\/\/(api-sub(?:-backup)?|api-[a-z0-9-]+)\.meitu\.com\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
-WinkVesdk = type=http-response,pattern=^https?:\/\/vesdk\.meitu\.com\/(subscribe\/|meitu_ai\/valid),requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
-MeituXiuxiu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d+\/(vip|user|center|home|h\d)\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
-MeituPosters = type=http-response,pattern=^https?:\/\/api\.posters\.meitu\.com\/center\/user_rights(_consume)?\.json,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/freebuff/e47c9f8453859ef6dfdb2b51/js/Meitu/MeituSVIP.js
+MeituSVIP = type=http-response,pattern=^https?:\/\/(api-sub(?:-backup)?|api-[a-z0-9-]+)\.meitu\.com\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js
+WinkVesdk = type=http-response,pattern=^https?:\/\/vesdk\.meitu\.com\/(subscribe\/|meitu_ai\/valid),requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js
+MeituXiuxiu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d+\/(vip|user|center|home|h\d)\/,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js
+MeituPosters = type=http-response,pattern=^https?:\/\/api\.posters\.meitu\.com\/center\/user_rights(_consume)?\.json,requires-body=1,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/Xwuan19/Premium/refs/heads/main/js/Meitu/MeituSVIP.js
 
 [MITM]
 hostname = %APPEND% api-sub.meitu.com, api-sub-backup.meitu.com, api-*.meitu.com, vesdk.meitu.com, *.xiuxiu.meitu.com, api.posters.meitu.com
